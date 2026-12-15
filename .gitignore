@@ -1,0 +1,11 @@
+# Build output (rebuilt by build.sh / install.sh)
+build/
+
+# macOS
+.DS_Store
+
+# Never commit recordings, notes or settings if they end up here by accident
+recordings/
+*.wav
+*.flac
+config.json
